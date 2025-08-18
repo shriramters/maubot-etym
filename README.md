@@ -15,6 +15,9 @@ To use the bot, simply type `!etym <word> [language_code]` in a room where the b
 -   `<word>`: The word to look up.
 -   `[language_code]`: (Optional) The language of the word. Defaults to `eng` (English).
 
+<img width="316" height="397" alt="image" src="https://github.com/user-attachments/assets/c59ce844-f803-46c9-957c-8a44fef71b54" />
+
+
 ### Example
 
 `!etym psychoneuroendocrinological`
